@@ -5,7 +5,7 @@
 * [[Download|download]]
 * [[FAQ|faq]]
 * [[How To/Guide|How To/Guide]]
-* [[Discussions/Proposals|Discussions-Proposals]]
+* [[Discussions/Proposals|Discussions-and-Proposals]]
 * [[Issue/Bug|Issue-Bug]]
 * [[Credits|credits]]
 * [[Changelog|changelog]]
