@@ -10,3 +10,4 @@
 * [[Credits|Credits]]
 * [[Changelog|Changelog]]
 * [[Test Alpha version|Test Alpha version]]
+* [[HELP WANTED|HELP WANTED]]
