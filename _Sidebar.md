@@ -4,7 +4,7 @@
 * [[How it works|how-it-works]]
 * [[Download|download]]
 * [[FAQ|faq]]
-* [[How To|How To]]
+* [[How To/Guide|How To/Guide]]
 * [[Discussions|discussions]]
 * [[Issue/Bug|Issue-Bug]]
 * [[Credits|credits]]
