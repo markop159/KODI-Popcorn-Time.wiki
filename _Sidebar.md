@@ -4,7 +4,7 @@
 * [[Download|download]]
 * [[FAQ|faq]]
 * [[Discussions|discussions]]
-* [[Issue|issue]]
+* [[Issue/Bug|Issue-Bug]]
 * [[Credits|credits]]
 * [[Changelog|changelog]]
 * [[Test Alpha version|test-alpha-version]]
