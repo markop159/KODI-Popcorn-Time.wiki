@@ -25,3 +25,6 @@ Great deal of new things
 - [x] Tuning and optimization
 - [x] New structure
 - [ ] Do not show the loading window, when there is a cache
+
+## Screenshots ##
+[Screenshots/Version-0.7.x](http://github.com/Diblo/KODI-Popcorn-Time/tree/master/Screenshots/Version-0.7.x)
