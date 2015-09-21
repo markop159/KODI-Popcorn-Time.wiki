@@ -6,7 +6,7 @@
 * [[Download|download]]
 * [[FAQ|faq]]
 * [[Discussions|discussions]]
-* [[Issues||issues]]
+* [[Issue|issue]]
 * [[Credits|credits]]
 * [[Changelog|changelog]]
 * [[Test Alpha version|test-alpha-version]]
