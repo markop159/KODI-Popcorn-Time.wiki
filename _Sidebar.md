@@ -9,5 +9,5 @@
 * [[Issue/Bug|Issue and Bug]]
 * [[Credits|Credits]]
 * [[Changelog|Changelog]]
-* [[Test Alpha version|Test releases]]
+* [[Test releases|Test releases]]
 * [[Help wanted|Help wanted]]
