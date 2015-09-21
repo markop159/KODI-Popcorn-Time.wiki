@@ -1,13 +1,15 @@
-## Test the new 0.7.0 alpha version ##
-1. To test the Alpha release you need to download the source code from [master branch](https://github.com/Diblo/KODI-Popcorn-Time/tree/master/plugin.video.kodipopcorntime) and 'torrent2http-x.x.x.zip' file from [torrent2http](https://github.com/anteo/torrent2http/releases)
-2. Copy torrent2http's folders to the bin folder
-3. Make a zip file and install
+## Test Alpha version 0.6.6
+[KODI Popcorn Time 0.6.6~alpha.zip](https://drive.google.com/file/d/0B3fNnjj64nUpbFBGSjA1SXcxdEk/view?usp=sharing)
 
-## Warning! ##
+***
+
+## Test the new 0.7.0 alpha version ##
+[KODI Popcorn Time 0.7.0 alpha.zip](https://drive.google.com/file/d/0B3fNnjj64nUpR3loVklEd0tBb28/view?usp=sharing)
+
+### Warning! ###
 This is the first Alpha release, and not all work is done!
 
-Great deal of new things
-----------
+### Great deal of new things ###
 - [x] New and more icons
 - [x] New and improved setting possibilities (You will love it!)
 - [x] Has become ready to integrate TV series provider
@@ -26,5 +28,5 @@ Great deal of new things
 - [x] New structure
 - [ ] Do not show the loading window, when there is a cache
 
-## Screenshots ##
+### Screenshots ###
 http://github.com/Diblo/KODI-Popcorn-Time/tree/master/Screenshots/Version-0.7.x
