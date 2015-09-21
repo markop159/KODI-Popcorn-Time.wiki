@@ -1,2 +1,0 @@
-# What it is #
-With KODI Popcorn Time you can search for movies that you can see immediately in KODI.
