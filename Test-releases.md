@@ -11,7 +11,7 @@ http://github.com/Diblo/KODI-Popcorn-Time/tree/master/Screenshots/Version-0.6.x
 You can choose to download or create install zip file from the last sources.
 
 ### Download ###
-[KODI Popcorn Time 0.7.0 alpha.zip](https://drive.google.com/file/d/0B3fNnjj64nUpR3loVklEd0tBb28/view?usp=sharing) - Does not contain the latest codes.
+[KODI Popcorn Time 0.7.0~alpha.zip](https://drive.google.com/file/d/0B3fNnjj64nUpR3loVklEd0tBb28/view?usp=sharing) - Does not contain the latest codes.
 
 ### Warning! ###
 This is the first Alpha release, and not all work is done!
