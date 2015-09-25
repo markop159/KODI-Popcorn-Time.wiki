@@ -3,14 +3,14 @@
 
 ***
 
-### Warning! ###
-This is the first Alpha release, and not all work is done!
+## Test Alpha version 0.7.0 ##
+You can choose to download or create install zip file from the last sources.
 
 ### Download ###
 [KODI Popcorn Time 0.7.0 alpha.zip](https://drive.google.com/file/d/0B3fNnjj64nUpR3loVklEd0tBb28/view?usp=sharing) - Does not contain the latest codes.
 
-## Test Alpha version 0.7.0 ##
-You can choose to download or create install zip file from the last sources.
+### Warning! ###
+This is the first Alpha release, and not all work is done!
 
 ### Create an install zip from the last sources ###
 1. To test the Alpha release you need to download the source code from [master/plugin.video.kodipopcorntime](https://github.com/Diblo/KODI-Popcorn-Time/tree/master/plugin.video.kodipopcorntime) and [torrent2http](https://github.com/anteo/torrent2http)
