@@ -1,5 +1,5 @@
 ## Test Alpha version 0.6.6 ##
-[KODI Popcorn Time 0.6.6~alpha.zip](https://drive.google.com/file/d/0B3fNnjj64nUpbFBGSjA1SXcxdEk/view?usp=sharing)
+[KODI Popcorn Time 0.6.6~alpha.zip](https://drive.google.com/file/d/0B3fNnjj64nUpbFBGSjA1SXcxdEk/view?usp=sharing)  - Does not contain the latest codes.
 
 ***
 
