@@ -29,19 +29,43 @@ This is the Alpha release, and not all work is done!
 - [x] New and improved setting possibilities (You will love it!)
 - [x] Has become ready to integrate TV series provider
 - [ ] Writing provider to TV series (metadata and subtitles included)
-- [ ] Search
-- [ ] Search in more languages than English
 - [x] Setting: Preferred video quality
 - [x] Setting: Download and upload rate limit
 - [x] Setting: Prioritize hearing impaired subtitles
 - [x] Setting: Ability to add more proxy domains at once
 - [x] Integrated proxy domains
-- [ ] Better cache cleanup
+- [x] Better cache cleanup
 - [x] New and better torrent2http provider (https://github.com/anteo/torrent2http)
 - [x] Several modules have been removed
 - [x] Tuning and optimization
 - [x] New structure
-- [ ] Do not show the loading window, when there is a cache
+- [x] Do not show the loading window, when there is a cache
+- [ ] Improved prevention of debris
+
+### Alpha version 2 ###
+- [x] More icons
+- [x] Improved setting possibilities
+- [x] Setting: Improved proxy settings
+- [x] Search
+- [x] Better cache cleanup
+- [x] Several modules have been removed
+- [x] New structure
+- [x] Do not show the loading window, when there is a cache
+
+### Alpha version 1 ###
+- [x] New and more icons
+- [x] New and improved setting possibilities (You will love it!)
+- [x] Has become ready to integrate TV series provider
+- [ ] Search
+- [x] Setting: Preferred video quality
+- [x] Setting: Download and upload rate limit
+- [x] Setting: Prioritize hearing impaired subtitles
+- [x] Setting: Ability to add more proxy domains at once
+- [x] Integrated proxy domains
+- [x] New and better torrent2http provider (https://github.com/anteo/torrent2http)
+- [x] Several modules have been removed
+- [x] Tuning and optimization
+- [x] New structure
 
 ### Screenshots ###
 http://github.com/Diblo/KODI-Popcorn-Time/tree/master/Screenshots/Version-0.7.x
