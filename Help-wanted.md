@@ -11,7 +11,7 @@ Can you compile torrent2http for android x86 please feel free to send it to me.
 - [ ] Chinese
 - [x] Dutch by [@JKetelaar](https://github.com/JKetelaar)
 - [ ] English (One who can save me from all my mistakes)
-- [ ] French
+- [x] French [@stephaneAG](https://github.com/stephaneAG)
 - [ ] German
 - [x] Polish by [@majki09](https://github.com/majki09)
 - [x] Portuguese-Brazil by [@leandrotsampa](https://github.com/leandrotsampa)
