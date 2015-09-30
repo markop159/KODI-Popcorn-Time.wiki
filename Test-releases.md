@@ -27,6 +27,7 @@ This is the Alpha release, and not all work is done!
 ### Great deal of new things ###
 - [x] New and more icons
 - [x] Improved view and navigation
+- [x] Checks whether there is room for movie
 - [x] New and improved setting possibilities (You will love it!)
 - [x] Has become ready to integrate TV series provider
 - [ ] Writing provider to TV series (metadata and subtitles included)
@@ -46,6 +47,7 @@ This is the Alpha release, and not all work is done!
 
 ### Alpha version 2 ###
 - [x] Improved view and navigation
+- [x] Checks whether there is room for movie
 - [x] More icons
 - [ ] Writing provider to TV series (metadata and subtitles included)
 - [x] Improved setting possibilities
@@ -61,6 +63,7 @@ This is the Alpha release, and not all work is done!
 
 ### Alpha version 1 ###
 - [x] New and more icons
+- [ ] Checks whether there is room for movie
 - [x] New and improved setting possibilities (You will love it!)
 - [x] Has become ready to integrate TV series provider
 - [ ] Search
