@@ -12,7 +12,7 @@
     - stackoverflow.com [replacement for python statvfs](http://stackoverflow.com/questions/1749928/replacement-for-python-statvfs#comment42443537_1749950)
     - developer.android.com [StatFs](http://developer.android.com/reference/android/os/StatFs.html)
     - groups.google.com [os.statvfs](https://groups.google.com/forum/#!msg/python-for-android/v9rb5d3l7Ok/IyQBFEV6FqsJ)
-    - Maby a solution to this http://stackoverflow.com/questions/4260116/find-size-and-free-space-of-the-filesystem-containing-a-given-file
+    - Maby a solution http://stackoverflow.com/questions/4260116/find-size-and-free-space-of-the-filesystem-containing-a-given-file
 4. torrent2http is not compatible with PIE.
    - https://en.m.wikipedia.org/wiki/Position-independent_code
    - http://stackoverflow.com/questions/24818902/running-a-native-library-on-android-l-error-only-position-independent-executab
