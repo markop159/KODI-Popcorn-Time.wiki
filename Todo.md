@@ -12,5 +12,6 @@
     - stackoverflow.com [replacement for python statvfs](http://stackoverflow.com/questions/1749928/replacement-for-python-statvfs#comment42443537_1749950)
     - developer.android.com [StatFs](http://developer.android.com/reference/android/os/StatFs.html)
     - groups.google.com [os.statvfs](https://groups.google.com/forum/#!msg/python-for-android/v9rb5d3l7Ok/IyQBFEV6FqsJ)
+    - Maby a solution to this http://stackoverflow.com/questions/4260116/find-size-and-free-space-of-the-filesystem-containing-a-given-file
 4. Fix overlay text in player
 5. Other [Milestone: Version 0.7.0](https://github.com/Diblo/KODI-Popcorn-Time/milestones/Version%200.7.0)
