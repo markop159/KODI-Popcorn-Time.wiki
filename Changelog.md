@@ -1,1 +1,1 @@
-Check out the [releases](https://github.com/Diblo/KODI-Popcorn-Time/releases) tab.
+**This page have moved to [[Download|Download]]**
