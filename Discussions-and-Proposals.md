@@ -1,1 +1,1 @@
-There is one active threads on [tvaddons.ag](http://forums.tvaddons.ag/threads/32586-KODI-Popcorn-Time?p=271031). However, proposals may also be posted under [Issues](https://github.com/Diblo/KODI-Popcorn-Time/issues).
+**This page have moved to [Discussions, Proposals, Issues and Bugs](https://github.com/Diblo/KODI-Popcorn-Time/wiki/Discussions%2C-Proposals%2C-Issues-and-Bugs)**
