@@ -1,1 +1,1 @@
-**This page have moved to [Download test releases](https://github.com/Diblo/KODI-Popcorn-Time/wiki/Download-test-releases)**
+**This page have moved to [[Download test releases|Download test releases]]**
