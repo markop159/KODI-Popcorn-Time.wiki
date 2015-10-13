@@ -1,0 +1,1 @@
+This page have moved to [About KODI Popcorn Time](https://github.com/Diblo/KODI-Popcorn-Time/wiki/About-KODI-Popcorn-Time)
