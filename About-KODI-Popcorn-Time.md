@@ -1,4 +1,4 @@
-## What it is ##
+## What is KODI Popcorn Time ##
 With KODI Popcorn Time you can search for movies that you can see immediately in KODI.
 
 ## How it works ##
