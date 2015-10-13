@@ -1,3 +1,1 @@
-KODI Popcorn Time is actually two parts:
-* _KODI Popcorn Time_: the add-on  written in Python.
-* `torrent2http`: a custom torrent client written in Go and leveraging libtorrent-rasterbar, that turns magnet links into HTTP endpoints, using sequential download.
+**This page have moved to [About KODI Popcorn Time](https://github.com/Diblo/KODI-Popcorn-Time/wiki/About-KODI-Popcorn-Time)**
