@@ -6,7 +6,6 @@
 * [[Discussions, Proposals, Issues and Bugs|Discussions, Proposals, Issues and Bugs]]
 * [[Credits|Credits]]
 * [[Changelog|Changelog]]
-* [[How To/Guides|How To and Guides]]
 * [[Download test releases|Download test releases]]
 * [[Help wanted|Help wanted]]
 * [[Todo|Todo]]
