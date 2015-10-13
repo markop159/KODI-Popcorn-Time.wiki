@@ -1,5 +1,5 @@
 * [[Home|Welcome to the KODI Popcorn Time wiki!]]
-* [[What is KODI Popcorn Time|What is KODI Popcorn Time]]
+* [[About KODI Popcorn Time|About KODI Popcorn Time]]
 * [[Supported Platforms|Supported Platforms]]
 * [[Download|Download]]
 * [[FAQ|FAQ]]
