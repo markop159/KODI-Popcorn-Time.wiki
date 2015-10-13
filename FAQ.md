@@ -29,3 +29,6 @@ KODI Popcorn Time will seed the file you're watching until it's finished playing
 Probably your network is too slow and you are hitting a time out used for HTTP on KODI.
 You can increase the time-out as documented [here](http://kodi.wiki/view/Advancedsettings.xml#playlisttimeout). Please
 note that increasing the time-out won't make your network faster, you just will wait more time before the torrent is interrupted.
+
+## Other questions ##
+[Support Question - Open](http://github.com/Diblo/KODI-Popcorn-Time/labels/Support%20Question) and [Support Question - Closed](http://github.com/Diblo/KODI-Popcorn-Time/issues?q=label%3A%22Support+Question%22+is%3Aclosed)
