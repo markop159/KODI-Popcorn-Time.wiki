@@ -5,5 +5,5 @@
 * [[FAQ|FAQ]]
 * [[Discussions, Proposals, Issues and Bugs|Discussions, Proposals, Issues and Bugs]]
 * [[Help wanted|Help wanted]]
-* [[Todo|Todo]]
 * [[Credits|Credits]]
+* [[Todo|Todo]]
