@@ -1,1 +1,1 @@
-**This page have moved to [Discussions, Proposals, Issues and Bugs](https://github.com/Diblo/KODI-Popcorn-Time/wiki/Discussions%2C-Proposals%2C-Issues-and-Bugs)**
+**This page have moved to [[Discussions, Proposals, Issues and Bugs|Discussions, Proposals, Issues and Bugs]]**
