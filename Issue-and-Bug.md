@@ -1,1 +1,1 @@
-Please, file an issue :) - [Issues](https://github.com/Diblo/KODI-Popcorn-Time/issues)
+**This page have moved to [Discussions, Proposals, Issues and Bugs](https://github.com/Diblo/KODI-Popcorn-Time/wiki/Discussions%2C-Proposals%2C-Issues-and-Bugs)**
