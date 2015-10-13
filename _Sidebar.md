@@ -4,7 +4,6 @@
 * [[Download|Download]]
 * [[FAQ|FAQ]]
 * [[Discussions, Proposals, Issues and Bugs|Discussions, Proposals, Issues and Bugs]]
-* [[Download test releases|Download test releases]]
 * [[Help wanted|Help wanted]]
 * [[Todo|Todo]]
 * [[Credits|Credits]]
