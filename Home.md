@@ -1,4 +1,3 @@
-* [[Home|Home]]
 * [[About KODI Popcorn Time|About KODI Popcorn Time]]
 * [Screenshots](http://github.com/Diblo/KODI-Popcorn-Time/tree/master/Screenshots/Version-0.6.x)
 * [[Supported Platforms|Supported Platforms]]
