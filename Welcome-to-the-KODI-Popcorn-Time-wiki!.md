@@ -1,1 +1,1 @@
-**This page have moved to [[Home|Home]]
+**This page have moved to [[Home|Home]]**
