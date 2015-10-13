@@ -1,1 +1,1 @@
-**This page have moved to [[Download test releases|Download test releases]]**
+**This page have moved to [[Download|Download]]**
