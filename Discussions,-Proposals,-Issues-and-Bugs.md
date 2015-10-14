@@ -14,7 +14,7 @@ Follow one or both guides from KODI.
 * [Log file/File manager access](http://kodi.wiki/view/Log_file/File_manager_access)
 
 ### No content or stream fails ###
-When you are missing content or stream fails, the be sure to activate debugging in KODI Popcorn Time settings.
+When you are missing content or stream fails, you also need to activate debugging in KODI Popcorn Time settings.
 
 ![KODI Popcorn Time - Settings Advanced 1](https://raw.githubusercontent.com/Diblo/KODI-Popcorn-Time/master/Screenshots/Version-0.7.x/KODI_Popcorn_Time_-_Settings_Advanced_1.jpg)
 
