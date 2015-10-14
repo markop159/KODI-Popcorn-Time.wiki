@@ -7,7 +7,9 @@ There is one active threads on [tvaddons.ag](http://forums.tvaddons.ag/addon-rel
 Please, file an issue :) - [Issues](http://github.com/Diblo/KODI-Popcorn-Time/issues)
 
 ### How to submit a log file ###
-We must always have the `xbmc.log` file when you post a issue. Follow one or both guides from KODI. _(Remember to read "No content or stream fails" below)_
+We must always have the `xbmc.log` file when you post a issue. _(Remember to read "No content or stream fails" below)_
+
+Follow one or both guides from KODI.
 * [Log file/Easy](http://kodi.wiki/view/Log_file/Easy)
 * [Log file/File manager access](http://kodi.wiki/view/Log_file/File_manager_access)
 
