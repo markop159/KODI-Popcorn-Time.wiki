@@ -21,10 +21,11 @@ This is the Alpha release, and not all work is done!
 \- Does not contain the latest updates.
 
 ### Create an install zip from the last sources ###
-1. To test the Alpha release you need to download the source code from [master/plugin.video.kodipopcorntime](https://github.com/Diblo/KODI-Popcorn-Time/tree/master/plugin.video.kodipopcorntime) and [torrent2http](https://github.com/anteo/torrent2http)
-2. Copy torrent2http's folders to the bin folder
-3. Make a zip file and install
-4. **Only Alpha version 2.** Goto the addon settings and clear cache before running the addon. 
+1. To test the Alpha release you need to download the source code from [master/plugin.video.kodipopcorntime](http://github.com/Diblo/KODI-Popcorn-Time/tree/master/plugin.video.kodipopcorntime) and [script.module.torrent2http](http://github.com/anteo/xbmc.repository/blob/master/script.module.torrent2http/script.module.torrent2http-0.0.9.zip)
+2. Open `script.module.torrent2http-x.x.x.zip`
+3. Copy the content of `\script.module.torrent2http\bin` to `plugin.video.kodipopcorntime\resources\bin`
+4. Make a zip file and install it
+5. **Only Alpha version 2.** Goto the addon settings and clear cache before running the addon. 
 
 ### Great deal of new things ###
 - [x] New and more icons
