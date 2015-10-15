@@ -11,7 +11,7 @@ We must always have the `xbmc.log` or `kodi.log` file when you post a issue. _(R
 
 Follow one or both guides from KODI.
 * [Log file/Easy](http://kodi.wiki/view/Log_file/Easy)
-* [Log file/File manager access](http://kodi.wiki/view/Log_file/File_manager_access)
+* [Log file/File manager access](http://kodi.wiki/view/Log_file/File_manager_access) and use [Pastebin.com](http://pastebin.com/) to poste the log file
 
 ### No content or stream fails ###
 When you are missing content or stream fails, you also need to activate debugging in KODI Popcorn Time settings.
