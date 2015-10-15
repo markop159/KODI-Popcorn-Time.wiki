@@ -5,7 +5,7 @@ You will also find the changelog under the [releases](http://github.com/Diblo/KO
 ***
 
 ## Test Alpha version 0.6.6 ##
-[KODI Popcorn Time 0.6.6~alpha.zip](https://drive.google.com/file/d/0B3fNnjj64nUpbFBGSjA1SXcxdEk/view?usp=sharing)  - Does not contain the latest updates.
+[KODI Popcorn Time 0.6.6~alpha.zip](http://drive.google.com/file/d/0B3fNnjj64nUpbFBGSjA1SXcxdEk/view?usp=sharing)  - Does not contain the latest updates.
 
 ***
 
@@ -16,16 +16,15 @@ You can choose to download or create install zip file from the last sources.
 This is the Alpha release, and not all work is done!
 
 ### Download ###
-[KODI Popcorn Time 0.7.0~alpha2.zip](https://drive.google.com/file/d/0B3fNnjj64nUpdnZXM2dYb05NUzg/view?usp=sharing) **NOTE:** Goto the addon settings and clear cache before running the addon.<br/>
-[KODI Popcorn Time 0.7.0~alpha.zip](https://drive.google.com/file/d/0B3fNnjj64nUpR3loVklEd0tBb28/view?usp=sharing)<br/> 
-\- Does not contain the latest updates.
+[KODI Popcorn Time 0.7.0~alpha2.zip](http://drive.google.com/file/d/0B3fNnjj64nUpdnZXM2dYb05NUzg/view?usp=sharing)<br/>
+[KODI Popcorn Time 0.7.0~alpha.zip](http://drive.google.com/file/d/0B3fNnjj64nUpR3loVklEd0tBb28/view?usp=sharing)
 
-### Create an install zip from the last sources ###
-1. To test the Alpha release you need to download the source code from [master/plugin.video.kodipopcorntime](http://github.com/Diblo/KODI-Popcorn-Time/tree/master/plugin.video.kodipopcorntime) and [script.module.torrent2http](http://github.com/anteo/xbmc.repository/blob/master/script.module.torrent2http/script.module.torrent2http-0.0.9.zip)
-2. Open `script.module.torrent2http-x.x.x.zip`
-3. Copy the content of `\script.module.torrent2http\bin` to `plugin.video.kodipopcorntime\resources\bin`
-4. Make a zip file and install it
-5. **Only Alpha version 2.** Goto the addon settings and clear cache before running the addon. 
+_Does not contain the latest updates._
+
+### Create a zip from the last sources ###
+1. Download the source code from [master/plugin.video.kodipopcorntime](http://github.com/Diblo/KODI-Popcorn-Time/tree/master/plugin.video.kodipopcorntime) and the zip file `script.module.torrent2http-x.x.x.zip` from [anteo/xbmc.repository/.../script.module.torrent2http](http://github.com/anteo/xbmc.repository/blob/master/script.module.torrent2http)
+2. Open `script.module.torrent2http-x.x.x.zip` and copy the content of `\script.module.torrent2http\bin` to `plugin.video.kodipopcorntime\resources\bin`
+4. Zip the folder `plugin.video.kodipopcorntime` and install the zip file
 
 ### Great deal of new things ###
 - [x] New and more icons
@@ -40,7 +39,7 @@ This is the Alpha release, and not all work is done!
 - [x] Setting: Ability to add more proxy domains at once
 - [x] Integrated proxy domains
 - [x] Better cache cleanup
-- [x] New and better torrent2http provider (https://github.com/anteo/torrent2http)
+- [x] New and better torrent2http provider (http://github.com/anteo/torrent2http)
 - [x] Several modules have been removed
 - [x] Tuning and optimization
 - [x] New structure
@@ -75,7 +74,7 @@ This is the Alpha release, and not all work is done!
 - [x] Setting: Prioritize hearing impaired subtitles
 - [x] Setting: Ability to add more proxy domains at once
 - [x] Integrated proxy domains
-- [x] New and better torrent2http provider (https://github.com/anteo/torrent2http)
+- [x] New and better torrent2http provider (http://github.com/anteo/torrent2http)
 - [x] Several modules have been removed
 - [x] Tuning and optimization
 - [x] New structure
