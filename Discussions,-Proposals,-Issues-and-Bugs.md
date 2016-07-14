@@ -1,10 +1,10 @@
 ## Discussions and proposals ##
-There is one active threads on [tvaddons.ag](http://forums.tvaddons.ag/addon-releases/32586-kodi-popcorn-time.html). However, proposals may also be posted under [Issues](http://github.com/Diblo/KODI-Popcorn-Time/issues).
+Proposals can be posted in [Issues](https://github.com/markop159/KODI-Popcorn-Time/issues).
 
 ***
 
 ## Issues and Bugs ##
-Please, file an issue :) - [Issues](http://github.com/Diblo/KODI-Popcorn-Time/issues)
+Please, file an issue :) - [Issues](https://github.com/markop159/KODI-Popcorn-Time/issues)
 
 ### How to submit a log file ###
 We must always have the `xbmc.log` or `kodi.log` file when you post a issue. _(Remember to read "No content or stream fails" below)_
