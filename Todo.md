@@ -1,2 +1,2 @@
-1. Fix timeout issue on some devices
-2. TV Shows integration
+1. [x] Fix timeout issue on some devices
+2. [ ] TV Shows integration
