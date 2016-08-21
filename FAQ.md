@@ -1,5 +1,5 @@
 ## I can't code. How can I help? ##
-Spread the word. Talk about it with your friends, show them, make videos, tutorials. Talk about it on social networks, blogs etc... Add Credits to your description and link to the [official page](https://markop159.github.io/KodiPopcornTime/)
+Spread the word. Talk about it with your friends, show them, make videos, tutorials. Talk about it on social networks, blogs etc... Add Credits to your description and link to the [official page].(https://markop159.github.io/KodiPopcornTime/)
 
 ## The plug-in doesn't work at all, what can I do? ##
 Post your issue on the [issues](https://github.com/markop159/KODI-Popcorn-Time/issues) page with your kodi.log.
