@@ -1,5 +1,5 @@
 * [[About KODI Popcorn Time|About KODI Popcorn Time]]
-* [Screenshots](http://github.com/Diblo/KODI-Popcorn-Time/tree/master/Screenshots/Version-0.6.x)
+* [Screenshots](https://github.com/markop159/KODI-Popcorn-Time/tree/master/Screenshots/Version-1.5.x)
 * [[Supported Platforms|Supported Platforms]]
 * [[Download|Download]]
 * [[FAQ|FAQ]]
