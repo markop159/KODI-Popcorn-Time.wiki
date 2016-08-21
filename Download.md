@@ -18,4 +18,4 @@ It is recomended to install KODI Popcorn Time from repository.
 4. Zip the folder `plugin.video.kodipopcorntime` and install the zip file
 
 ### Screenshots ###
-Screenshots are not available at this time :)
+https://github.com/markop159/KODI-Popcorn-Time/tree/master/Screenshots/Version-1.5.x
