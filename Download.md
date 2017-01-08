@@ -6,19 +6,7 @@ It is recomended to install KODI Popcorn Time from repository.
 
 [Ver 1.0.0](https://github.com/markop159/KODI-Popcorn-Time/blob/master/Releases/plugin.video.kodipopcorntime.repository/plugin.video.kodipopcorntime.repository-1.0.0.zip?raw=true)
 ### KODI Popcorn Time add-on ###
-[Ver 1.5.4.rc2](https://github.com/markop159/Markop159-repository/blob/master/Releases/plugin.video.kodipopcorntime/plugin.video.kodipopcorntime-1.5.4.rc2.zip?raw=true)
-
-[Ver 1.5.3.rc1](https://github.com/markop159/Markop159-repository/blob/master/Releases/plugin.video.kodipopcorntime/plugin.video.kodipopcorntime-1.5.3.rc1.zip?raw=true)
-
-[Ver 1.5.2.b](https://github.com/markop159/Markop159-repository/blob/master/Releases/plugin.video.kodipopcorntime/plugin.video.kodipopcorntime-1.5.2.b.zip?raw=true)
-
-[Ver 1.5.1.b](https://github.com/markop159/Markop159-repository/blob/master/Releases/plugin.video.kodipopcorntime/plugin.video.kodipopcorntime-1.5.1.b.zip?raw=true)
-
-[Ver 1.5.0.b](https://github.com/markop159/Markop159-repository/blob/master/Releases/plugin.video.kodipopcorntime/plugin.video.kodipopcorntime-1.5.0.b.zip?raw=true)
-
-[Ver 1.0.1.b](https://github.com/markop159/Markop159-repository/blob/master/Releases/plugin.video.kodipopcorntime/plugin.video.kodipopcorntime-1.0.1.b.zip?raw=true)
-
-[Ver 1.0.0.b](https://github.com/markop159/Markop159-repository/blob/master/Releases/plugin.video.kodipopcorntime/plugin.video.kodipopcorntime-1.0.0.b.zip?raw=true)
+[Ver 1.6.2](https://github.com/markop159/Markop159-repository/blob/master/Releases/plugin.video.kodipopcorntime/plugin.video.kodipopcorntime-1.6.2.zip?raw=true)
 
 ***
 
